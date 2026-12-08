@@ -8,4 +8,6 @@ title: "ज्योतिष-साङ्गणकाः Jyotisha coders"
 हरिः, ॐ! स्वागतम्!
 We are open source Jyotisha programmers.
 
+- [Jyotisha Python tools & generated pañcāṅgas](https://jyotisham.github.io/jyotisha/)
+- [Adyatithi festival & observance repository](https://jyotisham.github.io/adyatithi/)
 - Related theory - [VV](http://vishvasa.github.io/jyotiSham)

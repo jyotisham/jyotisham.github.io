@@ -5,6 +5,8 @@ contents:
   - title: Home
     url: recdir://
   - title: Jyotisha Python
-    url: jyotisha/
+    url: https://jyotisham.github.io/jyotisha/
+  - title: Adyatithi (Festivals)
+    url: https://jyotisham.github.io/adyatithi/
   - title: Sanskrit Coders site
     url: https://sanskrit-coders.github.io/
