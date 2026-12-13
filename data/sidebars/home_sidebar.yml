@@ -4,8 +4,8 @@ title: Parts
 contents:
   - title: Home
     url: recdir://
-  - title: Jyotisha Python
-    url: https://jyotisham.github.io/jyotisha-py/
+  - title: Jyotisha rust (Ephemeris & Calendars)
+    url: https://jyotisham.github.io/jyotishar/
   - title: grahachAra (Ephemeris)
     url: https://jyotisham.github.io/grahachara/
   - title: Adyatithi (Festivals)
