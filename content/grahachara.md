@@ -5,7 +5,7 @@ title: grahachAra — compact ephemeris kernels
 [grahachAra](https://github.com/jyotisham/grahachAra) is a Python package
 holding compact planetary ephemeris kernels and the tools to build them.
 It is the ephemeris-data backend of [Jyotisha Python
-tools](https://jyotisham.github.io/jyotisha/): jyotisha's backend tiers
+tools](https://jyotisham.github.io/jyotisha-py/): jyotisha's backend tiers
 (JPL DE430 for the modern range, then a slimmed DE441 kernel, then
 astropy's built-in ephemeris as fallback) read these kernels for dates
 outside DE430's ~1550–2650 coverage, giving accurate positions over the
@@ -29,7 +29,7 @@ full ~13200 BCE to 17191 CE span of DE441.
 ## Links
 
 - Repository: [github.com/jyotisham/grahachAra](https://github.com/jyotisham/grahachAra)
-- Used by: [Jyotisha Python tools](https://jyotisham.github.io/jyotisha/)
+- Used by: [Jyotisha Python tools](https://jyotisham.github.io/jyotisha-py/)
   (see its ephemeris backend, adopted to resolve the Swiss Ephemeris
   AGPL licensing incompatibility, jyotisham/jyotisha#218)
 
