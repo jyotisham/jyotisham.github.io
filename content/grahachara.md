@@ -3,7 +3,8 @@ title: grahachAra — compact ephemeris kernels
 ---
 
 [grahachAra](https://github.com/jyotisham/grahachAra) is a Python package
-holding compact planetary ephemeris kernels and the tools to build them.
+(and, in the same repository, a Rust crate) holding compact planetary
+ephemeris kernels and the tools to build them.
 It is the ephemeris-data backend of [Jyotisha Python
 tools](https://jyotisham.github.io/jyotisha-py/): jyotisha's backend tiers
 (JPL DE430 for the modern range, then a slimmed DE441 kernel, then
@@ -26,9 +27,20 @@ full ~13200 BCE to 17191 CE span of DE441.
   install it locally for jyotisha to discover. Kernel data itself is not
   stored in the repository.
 
+## Rust crate
+
+The repository also hosts a Rust crate,
+[`grahachara` on crates.io](https://crates.io/crates/grahachara): packed-kernel
+reading/evaluation, body positions, rise/set, phenomena and eclipse search,
+plus astronomical time reckoning (Julian dates, ΔT, sidereal time, Lahiri
+ayanāṁśa). It is the ephemeris engine of
+[jyotishar](https://jyotisham.github.io/jyotishar/) (the Rust pāñcāṅga
+implementation), consumed as `grahachara = "0.1.0"`.
+
 ## Links
 
 - Repository: [github.com/jyotisham/grahachAra](https://github.com/jyotisham/grahachAra)
+- Rust crate: [crates.io/crates/grahachara](https://crates.io/crates/grahachara)
 - Used by: [Jyotisha Python tools](https://jyotisham.github.io/jyotisha-py/)
   (see its ephemeris backend, adopted to resolve the Swiss Ephemeris
   AGPL licensing incompatibility, jyotisham/jyotisha#218)
