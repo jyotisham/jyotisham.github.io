@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jyotisham.github.io/jyotisha-py/</loc>
+  </url><url>
+    <loc>https://jyotisham.github.io/jyotisha-py/software/</loc>
+  </url><url>
+    <loc>https://jyotisham.github.io/categories/</loc>
+  </url><url>
+    <loc>https://jyotisham.github.io/jyotisha-py/software/contributing/</loc>
+  </url><url>
+    <loc>https://jyotisham.github.io/jyotisha-py/software/for_users/</loc>
+  </url><url>
+    <loc>https://jyotisham.github.io/grahachara/</loc>
+  </url><url>
+    <loc>https://jyotisham.github.io/search/</loc>
+    <priority>0.1</priority>
+  </url><url>
+    <loc>https://jyotisham.github.io/software-survey/</loc>
+  </url><url>
+    <loc>https://jyotisham.github.io/tags/</loc>
+  </url><url>
+    <loc>https://jyotisham.github.io/</loc>
+  </url>
+</urlset>
