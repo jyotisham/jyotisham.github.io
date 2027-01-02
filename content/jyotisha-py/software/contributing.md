@@ -47,6 +47,3 @@ was used).
   work, set `JYOTISHA_ASTROPY_EPHEMERIS=de430` in the environment before
   importing jyotisha (one-time JPL DE430 download into astropy's cache; see
   `docs-guide/01-installation.md`).
-
-## Deployment
-- [api.vedavaapi.org/jyotisha](http://api.vedavaapi.org/jyotisha)

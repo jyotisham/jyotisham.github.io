@@ -7,7 +7,7 @@ title = "+Software"
 
 The code itself is capable of typical (amAnta, chitra-at-180 ayanAMsha, असङ्क्रान्तिमासोऽधिकः ) based calculation as well as the ancient but now uncommon [tropical lunisolar system](https://vvasuki.github.io/jyotiSham/history/kauNDinyAyana/). 
 
-For a survey of similar software, see [here](https://jyotisham.github.io/astronomy/).
+For a survey of similar software, see [here](https://jyotisham.github.io/software-survey/).
 
 ## User guide
 See separate [page here](for_users/).

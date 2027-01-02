@@ -55,8 +55,6 @@ One can also select the festival cateogries to enable or disable; pick a differe
 - Please see the generated python sphynx docs in one of the following places (jyotisha.panchanga.scripts package docs may be particularly relevant):
     - [readthedocs site](http://jyotisha.readthedocs.io)
     - under docs/_build/html/index.html
-- REST API/ swagger web interface 
-    - Deployments at [vedavaapi](http://api.vedavaapi.org/jyotisha) - obsolete and unmaintained as of 2020.
 
 ## Calendars produced
 - Browse any pre-generated year or day: [year summary](https://jyotisham.github.io/jyotishar/year-summary/) and [day details](https://jyotisham.github.io/jyotishar/day-details/) viewers read the per-year TSV tables, or search everything from the [calendar lookup](https://jyotisham.github.io/jyotishar/lookup/) page.
